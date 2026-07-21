@@ -2,10 +2,9 @@
 async function first() {
   try {
     await new Promise((resolve) => setTimeout(resolve, 2000));
-    document.getElementById("dis1").innerText = "Hello World";
+    console.log("Hello World");
   } catch (error) {
-    ((document.getElementById("dis1").innerText = "koi masla a raha ha"),
-      error);
+    console.log("koi masla a raha ha");
   }
 }
 first();
@@ -15,10 +14,10 @@ async function second() {
     let i;
     for (i = 1; i <= 5; i++) {
       await new Promise((resolve) => setTimeout(resolve, 1000));
-      document.getElementById("dis2").innerText = i;
+      console.log(i);
     }
   } catch (error) {
-    document.getElementById("dis2").innerText = "koi masla a raha ha";
+    console.log("koi masla a raha ha");
   }
 }
 second();
@@ -33,13 +32,14 @@ const ab = (ms) => new Promise((resolve) => setTimeout(resolve, 1000));
 async function third() {
   try {
     await ab(1000);
-    document.getElementById("dis3").innerText = "task 1 Complete";
+    console.log("task 1 Complete");
     await ab(1000);
-    document.getElementById("dis3").innerText = "task 2 Complete";
+    console.log("task 2 Complete");
+    console.log();
     await ab(1000);
-    document.getElementById("dis3").innerText = "task 3 Complete";
+    console.log("task 3 Complete");
   } catch (error) {
-    document.getElementById("dis3").innerText = "koi masla a raha ha";
+    console.log("koi masla a raha ha");
   }
 }
 third();
@@ -54,15 +54,16 @@ const Tea = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 async function fourth() {
   try {
     await Tea(1000);
-    document.getElementById("dis4").innerText = "Boil water";
+    console.log("Boil water");
+
     await Tea(3000);
-    document.getElementById("dis4").innerText = "Add tea";
+    console.log("Add tea");
     await Tea(2000);
-    document.getElementById("dis4").innerText = "Add sugar";
+    console.log("Add sugar");
     await Tea(1000);
-    document.getElementById("dis4").innerText = "tea ready";
+    console.log("tea ready");
   } catch (error) {
-    document.getElementById("dis4").innerText = "koi masla a raha ha";
+    console.log("koi masla a raha ha");
   }
 }
 fourth();
@@ -77,13 +78,13 @@ const color = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 async function fivth() {
   try {
     await color(2000);
-    document.getElementById("dis5").innerText = "red";
+    console.log("red");
     await color(2000);
-    document.getElementById("dis5").innerText = "yellow";
+    console.log("yellow");
     await color(2000);
-    document.getElementById("dis5").innerText = "green";
+    console.log("green");
   } catch (error) {
-    document.getElementById("dis5").innerText = "koi masla a raha ha";
+    console.log("koi masla a raha ha");
   }
 }
 
@@ -101,15 +102,15 @@ const activity = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 async function sixth() {
   try {
     await activity(1000);
-    document.getElementById("dis6").innerText = "Wake Up";
+    console.log("Wake Up");
     await activity(2000);
-    document.getElementById("dis6").innerText = "Breakfast";
+    console.log("Breakfast");
     await activity(1000);
-    document.getElementById("dis6").innerText = "Study";
+    console.log("Study");
     await activity(2000);
-    document.getElementById("dis6").innerText = "Sleep";
+    console.log("Sleep");
   } catch (error) {
-    document.getElementById("dis6").innerText = "koi masla a raha ha";
+    console.log("koi masla a raha ha");
   }
 }
 sixth();
